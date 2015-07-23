@@ -15,6 +15,15 @@ Add an **AdView** element to your layout XML. Add the **adiant** namespace as we
 <!-- ... -->
 ```
 
+## Banner ad types
+
+Type | Width | Height
+---- | ----- | ------
+BANNER_300_250 | 300 px | 250 px
+BANNER_728_90 | 728 px | 90 px
+BANNER_320_50 | 320 px | 50 px
+BANNER_320_100 | 320 px | 100 px
+BANNER_468_60 | 468 px | 60 px 
 Get a reference to the AdView element, give it your ad unit ID, and load an ad:
 
 ```java

@@ -50,6 +50,6 @@ And add the SDK's **aar** to your project's dependencies
 
 # Integration
 
-The easiest type of ad to integrate is [[Banner ads]].
+The easiest ads to integrate are [[Banner ads]].
 
 The SDK also supports [[Interstitial ads]] and [[Native ads]].

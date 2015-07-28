@@ -1,15 +1,15 @@
 # Get the SDK
 
-Currently, the SDK's binaries are hosted on GitHub.
+Currently, the SDK's binaries are hosted on Adiant's Maven repository.
 
 ## Gradle
 
-Add the SDK's GitHub Maven repository to your project:
+Add Adiant's Maven repository to your project:
 
 ```groovy
 repositories {
     maven {
-        url 'https://github.com/adiant/android-sdk-example/raw/master/releases'
+        url 'http://ftp.adiant.com/artifactory/libs-release'
     }
 }
 ```
@@ -24,13 +24,13 @@ dependencies {
 
 ## Maven
 
-Add the SDK's GitHub Maven repository to your project:
+Add Adiant's Maven repository to your project:
 
 ```xml
 <repositories>
     <repository>
-        <id>adiant-ads-repo</id>
-        <url>https://github.com/adiant/android-sdk-example/raw/master/releases</url>
+        <id>adiant-repo</id>
+        <url>http://ftp.adiant.com/artifactory/libs-release</url>
     </repository>
 </repositories>
 ```
@@ -46,10 +46,9 @@ And add the SDK's **aar** to your project's dependencies
         <type>aar</type>
     </dependency>
 </dependencies>
-```
 
 # Integration
 
-The easiest ads to integrate are [[Banner ads]].
+The ads that are easiest to integrate are [[Banner ads]].
 
 The SDK also supports [[Interstitial ads]] and [[Native ads]].

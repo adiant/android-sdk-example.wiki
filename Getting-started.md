@@ -46,6 +46,7 @@ And add the SDK's **aar** to your project's dependencies
         <type>aar</type>
     </dependency>
 </dependencies>
+```
 
 # Integration
 

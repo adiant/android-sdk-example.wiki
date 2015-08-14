@@ -39,9 +39,10 @@ Create a layout for native ads, e.g. list_item_native_ad.xml:
 </RelativeLayout>
 ```
 
-1. Create a **NativeAdFactory** instance as early as possible, and preload ads to show in the list.
-2. Wrap your list adapter within a **NativeAdAdapter**.
-3. Create a **NativeAdInflater** that will create the view for each native ad.
+0. Create a **NativeAdFactory** instance as early as possible, and preload ads to show in the list.
+0. Be sure to use your ad unit ID with the **NativeAdFactory**.
+0. Wrap your list adapter within a **NativeAdAdapter**.
+0. Create a **NativeAdInflater** that will create the view for each native ad.
 
 ```java
 @Override
@@ -49,7 +50,7 @@ public void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
 
     // create ad factory
-    NativeAdFactory adFactory = new NativeAdFactory(getActivity(), "7730-1157985988", new NativeAdArbiteur());
+    NativeAdFactory adFactory = new NativeAdFactory(getActivity(), "13325-2514722925", new NativeAdArbiter());
 
     // estimate total items shown
     adFactory.init(10);

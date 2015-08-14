@@ -1,6 +1,6 @@
 # Banner ads
 
-Add an **AdView** element to your layout XML. Add the **adiant** namespace as well.
+Add an **AdView** element to your layout XML. Be sure to replace the ad unit ID with your ID, and choose the size of the ads you want. Add the **adiant** namespace as well.
 
 ```xml
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -9,13 +9,13 @@ Add an **AdView** element to your layout XML. Add the **adiant** namespace as we
     <com.adiant.android.ads.AdView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:id="@+id/adViewBannerAd"
-        adiant:adunitid="7730-1157985988"
-        adiant:adtype="BANNER_468_60" />
+        adiant:adunitid="13325-2514722925"
+        adiant:adsize="AD_728_90"
+        adiant:smart="true" />
 <!-- ... -->
 ```
 
-Get a reference to the AdView element, give it your ad unit ID, and load an ad:
+Get a reference to the AdView element, set your ad unit ID and ad size (if you did not specify them in the XML), and load an ad:
 
 ```java
 @Override
@@ -31,12 +31,12 @@ protected void onCreate(Bundle savedInstanceState) {
 }
 ```
 
-## Banner ad types
+## Banner ad sizes
 
-Type | Width | Height
----- | ----- | ------
-BANNER_300_250 | 300 px | 250 px
-BANNER_728_90 | 728 px | 90 px
-BANNER_320_50 | 320 px | 50 px
-BANNER_320_100 | 320 px | 100 px
-BANNER_468_60 | 468 px | 60 px 
+Name       | Width  | Height
+----       | -----  | ------
+AD_300_250 | 300 px | 250 px
+AD_728_90  | 728 px | 90 px
+AD_320_50  | 320 px | 50 px
+AD_320_100 | 320 px | 100 px
+AD_468_60  | 468 px | 60 px

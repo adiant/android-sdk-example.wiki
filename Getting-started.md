@@ -18,7 +18,7 @@ And add the SDK's **aar** to your project's dependencies
 
 ```groovy
 dependencies {
-    compile 'com.adiant.android.ads:ads:1.0.0@aar'
+    compile 'com.adiant.android.ads:ads:1.1.0@aar'
 }
 ```
 
@@ -42,7 +42,7 @@ And add the SDK's **aar** to your project's dependencies
     <dependency>
         <groupId>com.adiant.android.ads</groupId>
         <artifactId>ads</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
         <type>aar</type>
     </dependency>
 </dependencies>

@@ -14,7 +14,7 @@ Add the **AdActivity** to your AndroidManifest.xml:
 </manifest>
 ```
 
-In your activity, instantiate the **InterstitialAd** class. Load an ad in the background, and show the add when the user proceeds forward in your app.
+In your activity, instantiate the **InterstitialAd** class, and give it your ad unit ID. Load an ad in the background, and show the add when the user proceeds forward in your app.
 
 ```java
 private InterstitialAd interstitial;
@@ -26,7 +26,7 @@ protected void onCreate(Bundle savedInstanceState) {
 
     // create interstial ad
     interstitial = new InterstitialAd(this);
-    interstitial.setAdUnitId("7730-1157985988");
+    interstitial.setAdUnitId("13323-2709803565");
     interstitial.setAdListener(new AdListener() {
         @Override
         public void onAdClosed() {

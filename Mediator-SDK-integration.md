@@ -61,3 +61,7 @@ ViewBinder binder = new ViewBinder.Builder(R.layout.list_item_native_ad)
     .daaIconImageId(R.id.native_ad_daa_icon_image)
     .build();
 ```
+
+### Display ads as usual
+
+No other changes are required to your code. Use the MoPub dashboard to set up the corresponding network campaigns and target the proper ad units.

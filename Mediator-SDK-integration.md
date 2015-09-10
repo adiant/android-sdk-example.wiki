@@ -36,19 +36,21 @@ This is required only to display Adblade's interstitial ads.
 
 To display interstitial ads, you must add Adblade's **AdActivity** to your AndroidManifest.xml. Please see the [[Interstitial ads]] guide for instructions.
 
-### Render the 
+### Render the native ad's display name
 
 This is required only to display Adblade's native ads.
 
-Adblade's native contain a "display name" field that is not directly supported by MoPub.
+Adblade's native ads contain a "display name" field that is not directly supported by MoPub. It describes the advertiser, and it might ordinarily be prefixed with "Sponsored by." It has a maximum length of 25 characters.
 
-To display this field, you must add an extra field when you create your **ViewBinder**. If the ID of the view that would display the "display name" is `textViewDisplayName`, then you would add this function call:
+To display this field, you will need to edit your native ad's layout XML to add a new TextView. Or, you can re-use an existing field in your native ad's layout XML.
+
+Then, you must add an extra field when you create your **ViewBinder**. If the ID of the view that will display the "display name" is `textViewDisplayName`, then you would add this function call:
 
 ```java
 addExtra(com.mopub.nativeads.AdbladeNative.EXTRA_DISPLAY_NAME, R.id.textViewDisplayName)
 ```
 
-Then, your complete ViewBinder creation might look like this:
+Afterward, your complete ViewBinder creation might look like this:
 
 ```java
 ViewBinder binder = new ViewBinder.Builder(R.layout.list_item_native_ad)

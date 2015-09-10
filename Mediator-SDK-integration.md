@@ -29,3 +29,33 @@ Additionally, you must specify your container's ID in the "Custom Event Class Da
 ```json
 {"container_id": "12345-0001112220"}
 ```
+
+### Add the Adblade activity to your manifest
+
+This is required only to display Adblade's interstitial ads.
+
+To display interstitial ads, you must add Adblade's **AdActivity** to your AndroidManifest.xml. Please see the [[Interstitial ads]] guide for instructions.
+
+### Render the 
+
+This is required only to display Adblade's native ads.
+
+Adblade's native contain a "display name" field that is not directly supported by MoPub.
+
+To display this field, you must add an extra field when you create your **ViewBinder**. If the ID of the view that would display the "display name" is `textViewDisplayName`, then you would add this function call:
+
+```java
+addExtra(com.mopub.nativeads.AdbladeNative.EXTRA_DISPLAY_NAME, R.id.textViewDisplayName)
+```
+
+Then, your complete ViewBinder creation might look like this:
+
+```java
+ViewBinder binder = new ViewBinder.Builder(R.layout.list_item_native_ad)
+    .mainImageId(R.id.imageView)
+    .titleId(R.id.textViewTitle)
+    .textId(R.id.textViewDescription)
+    .addExtra(com.mopub.nativeads.AdbladeNative.EXTRA_DISPLAY_NAME, R.id.textViewDisplayName)
+    .daaIconImageId(R.id.native_ad_daa_icon_image)
+    .build();
+```

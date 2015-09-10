@@ -1,0 +1,1 @@
+This page describes how to display Adblade's ads using another SDK. If you wish to use Adblade's SDK to render Adblade's ads, then please read our [[Getting started]] guide.

@@ -16,7 +16,7 @@ You can integrate all three types of ads, a combination of them, or a single ad 
 
 ### Enable custom events on the MoPub web interface
 
-On the MoPub web interface, create a network with the "Custom Native Network" type. Copy the value from the table below into the "Custom Event Class" field for the type of Adblade ads you want to display.
+On the MoPub web interface, create a network with the **Custom Native Network** type. Copy the value from the table below into the **Custom Event Class** field for the type of Adblade ads you want to display.
 
 Ad Type      | Custom Event Class
 ------------ | ------------------
@@ -24,7 +24,7 @@ Banner       | com.mopub.mobileads.AdbladeBanner
 Interstitial | com.mopub.mobileads.AdbladeInterstitial
 Native       | com.mopub.nativeads.AdbladeNative
 
-Additionally, you must specify your Adblade container's ID in the "Custom Event Class Data" field. The contents of the field must be valid JSON. For example, if your container's ID is `12345-0001112220`, then you would enter this into the field:
+Additionally, you must specify your Adblade container's ID in the **Custom Event Class Data** field. The contents of the field must be valid JSON. For example, if your container's ID is `12345-0001112220`, then you would enter this into the field:
 
 ```json
 {"container_id": "12345-0001112220"}

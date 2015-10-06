@@ -73,7 +73,7 @@ See our [[Getting started]] guide for instructions on including the Adblade SDK 
 
 ### Add Adblade's custom event files to your code
 
-If you wish to integrate **Banner** or **Interstitial** ads, create a **com.adiant.android.ads.admob** package in your project. Then, copy to this package [AdbladeBanner.java]() for banner ads or [AdbladeInterstitial.java]() for interstitial ads.
+If you wish to integrate **Banner** or **Interstitial** ads, create a **com.adiant.android.ads.admob** package in your project. Then, copy to this package [AdbladeBanner.java](https://github.com/adiant/android-sdk-mediation/blob/master/src/main/java/com/adiant/android/ads/admob/AdbladeBanner.java) for banner ads or [AdbladeInterstitial.java](https://github.com/adiant/android-sdk-mediation/blob/master/src/main/java/com/adiant/android/ads/admob/AdbladeInterstitial.java) for interstitial ads.
 
 You can integrate both of the ad types or a single ad type.
 

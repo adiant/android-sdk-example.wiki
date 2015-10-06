@@ -90,9 +90,8 @@ public class ExampleAdActivity extends Activity implements com.amazon.device.ads
         
         // initialize the Adblade ad view
         adbladeAdView = new com.adiant.android.ads.AdView(this);      
-        adbladeAdView.setAdSize(com.adiant.android.ads.AdSize.AD_728_90);
+        adbladeAdView.setAdSize(com.adiant.android.ads.AdSize.AD_320_50);
         adbladeAdView.setAdUnitId(MY_AD_UNIT_ID);
-        adbladeAdView.setSmart(true);
 
         // initialize view container
         adViewContainer = (ViewGroup)findViewById(R.id.ad_view);

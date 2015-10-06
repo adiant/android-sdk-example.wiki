@@ -66,6 +66,40 @@ ViewBinder binder = new ViewBinder.Builder(R.layout.list_item_native_ad)
 
 No other changes are required to your code. Use the MoPub dashboard to set up the corresponding network campaigns and target the proper ad units.
 
+## Admob
+### Add the Adblade SDK to your build
+
+See our [[Getting started]] guide for instructions on including the Adblade SDK in your build.
+
+### Add Adblade's custom event files to your code
+
+If you wish to integrate **Banner** or **Interstitial** ads, create a **com.adiant.android.ads.admob** package in your project. Then, copy to this package [AdbladeBanner.java]() for banner ads or [AdbladeInterstitial.java]() for interstitial ads.
+
+You can integrate both of the ad types or a single ad type.
+
+### Enable custom events on the Admob web interface
+
+On the Admob web interface, find your app on Monetize tab. Click on the "ad sources" link in the Ad Units table. Click on the **New Network** button, then click the **Custom Event** button. You will be prompted for information about the custom event. Copy the value from the table below into the **Class Name** field for the type of Adblade ads you want to display.
+
+Ad Type      | Custom Event Class
+------------ | ------------------
+Banner       | com.adiant.android.ads.admob.AdbladeBanner
+Interstitial | com.adiant.android.ads.admob.AdbladeInterstitial
+
+Additionally, you must specify your Adblade container's ID in the **Parameter** field. While this field is listed as optional, it is required to display Adblade ads.
+
+Also, you must enter a label. This value will not affect the way your ads are displayed.
+
+### Add the Adblade activity to your manifest
+
+This is required only to display Adblade's interstitial ads.
+
+To display interstitial ads, you must add Adblade's **AdActivity** to your AndroidManifest.xml. Please see the [[Interstitial ads]] guide for instructions.
+
+### Display ads as usual
+
+No other changes are required to your code.
+
 ## Amazon
 
 Amazon's Ads SDK does not support mediation. However, you can use Adblade's SDK as a fallback for Amazon's SDK. Amazon provides an [example](https://developer.amazon.com/public/apis/earn/mobile-ads/docs/with-other-sdks) of how this can be done. The example can be adapted to use Adblade. While this example is for banners, interstitial ads will work as well.

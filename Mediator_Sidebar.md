@@ -1,5 +1,5 @@
-[[Mediator-SDK-integration#mopub|MoPub]]
+[[MoPub|Mediator-SDK-integration#mopub]]
 
-[[Mediator-SDK-integration#admob|Admob]]
+[[Admob|Mediator-SDK-integration#admob]]
 
-[[Mediator-SDK-integration#amazon|Amazon]]
+[[Amazon|Mediator-SDK-integration#amazon]]

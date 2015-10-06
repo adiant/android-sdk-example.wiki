@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Getting started]]
+- [API Reference](http://adiant.github.io/android-sdk-example/javadoc/)
 - Integration
   - [[Banner ads]]
   - [[Interstitial ads]]
@@ -8,4 +9,3 @@
   - [[MoPub|Mediator-SDK-integration#mopub]]
   - [[Admob|Mediator-SDK-integration#admob]]
   - [[Amazon|Mediator-SDK-integration#amazon]]
-- [API Reference](http://adiant.github.io/android-sdk-example/javadoc/)

@@ -65,3 +65,66 @@ ViewBinder binder = new ViewBinder.Builder(R.layout.list_item_native_ad)
 ### Display ads as usual
 
 No other changes are required to your code. Use the MoPub dashboard to set up the corresponding network campaigns and target the proper ad units.
+
+## Amazon
+
+Amazon's Ads SDK does not support mediation. However, you can use Adblade's SDK as a fallback for Amazon's SDK. Amazon provides an [example](https://developer.amazon.com/public/apis/earn/mobile-ads/docs/with-other-sdks) of how this can be done. The example can be adapted to use Adblade. While this example is for banners, interstitial ads will work as well.
+
+```java
+public class ExampleAdActivity extends Activity implements com.amazon.device.ads.AdListener
+    private ViewGroup adViewContainer;
+    private com.amazon.device.ads.AdLayout amazonAdView;
+    private com.adiant.android.ads.AdView adbladeAdView;
+    private boolean amazonAdEnabled;
+
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.main);
+
+        // register your ID with the Amazon SDK
+        com.amazon.device.ads.AdRegistration.setAppKey(APP_ID);
+
+        // initialize the Amazon ad view
+        amazonAdView = new com.amazon.device.ads.AdLayout(this, com.amazon.device.ads.AdSize.SIZE_320x50);
+        amazonAdView.setListener(this);
+        
+        // initialize the Adblade ad view
+        adbladeAdView = new com.adiant.android.ads.AdView(this);      
+        adbladeAdView.setAdSize(com.adiant.android.ads.AdSize.AD_728_90);
+        adbladeAdView.setAdUnitId(MY_AD_UNIT_ID);
+        adbladeAdView.setSmart(true);
+
+        // initialize view container
+        adViewContainer = (ViewGroup)findViewById(R.id.ad_view);
+        amazonAdEnabled = true;
+        adViewContainer.addView(amazonAdView);
+
+        // load an ad
+        amazonAdView.loadAd(new com.amazon.device.ads.AdTargetingOptions());
+    }
+
+    @Override
+    public void onAdLoaded(com.amazon.device.ads.AdLayout view, AdProperties adProperties) {
+        // Amazon ad was loaded
+        // if necessary, replace Adblade view with Amazon view
+        if (!amazonAdEnabled) {
+            amazonAdEnabled = true;
+            adViewContainer.removeView(adbladeAdView);
+            adViewContainer.addView(amazonAdView);
+        }
+    }
+
+    @Override
+    public void onAdFailedToLoad(com.amazon.device.ads.AdLayout view, AdError error) {
+        // call Adblade SDK for backfill
+        // if necessary, replace Amazon view with Adblade view
+        if (amazonAdEnabled) {
+            amazonAdEnabled = false;
+            adViewContainer.removeView(amazonAdView);
+            adViewContainer.addView(adbladeAdView);
+        }
+
+        adbladeAdView.loadAd();
+    }
+}
+```

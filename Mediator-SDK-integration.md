@@ -116,7 +116,7 @@ public class ExampleAdActivity extends Activity implements com.amazon.device.ads
 
     @Override
     public void onAdFailedToLoad(com.amazon.device.ads.AdLayout view, AdError error) {
-        // call Adblade SDK for backfill
+        // Amazon could not load an ad
         // if necessary, replace Amazon view with Adblade view
         if (amazonAdEnabled) {
             amazonAdEnabled = false;
@@ -124,6 +124,7 @@ public class ExampleAdActivity extends Activity implements com.amazon.device.ads
             adViewContainer.addView(adbladeAdView);
         }
 
+        // call Adblade SDK for backfill
         adbladeAdView.loadAd();
     }
 }

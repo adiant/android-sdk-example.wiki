@@ -8,9 +8,11 @@ See our [[Getting started]] guide for instructions on including the Adblade SDK 
 
 ### Add Adblade's custom event files to your code
 
-If you wish to integrate **Banner** or **Interstitial** ads, create a **com.mopub.mobileads** package in your project. Then, copy to this package [AdbladeBanner.java](https://github.com/adiant/mopub-android-sdk/blob/master/extras/src/com/mopub/mobileads/AdbladeBanner.java) for banner ads or [AdbladeInterstitial.java](https://github.com/adiant/mopub-android-sdk/blob/master/extras/src/com/mopub/mobileads/AdbladeInterstitial.java) for interstitial ads.
+If you wish to integrate **Banner** or **Interstitial** ads, create a **com.mopub.mobileads** package in your project. Then, copy to this package [AdbladeBanner.java](https://github.com/adiant/android-sdk-mediation/blob/master/src/main/java/com/mopub/mobileads/AdbladeBanner.java) for banner ads or [AdbladeInterstitial.java](https://github.com/adiant/android-sdk-mediation/blob/master/src/main/java/com/mopub/mobileads/AdbladeInterstitial.java) for interstitial ads.
 
-If you wish to integrate **Native** ads, create a **com.mopub.nativeads** package in your project. Then, copy to this package [AdbladeNative.java](https://github.com/adiant/mopub-android-sdk/blob/master/extras/src/com/mopub/nativeads/AdbladeNative.java).
+If you wish to integrate **Native** ads, create a **com.mopub.nativeads** package in your project. Then, copy to this package [AdbladeNative.java](https://github.com/adiant/android-sdk-mediation/blob/master/src/main/java/com/mopub/nativeads/AdbladeNative.java).
+
+**For MoPub 3.x**: You should copy [AdbladeNative-v3.java](https://github.com/adiant/android-sdk-mediation/blob/master/src/main/java/com/mopub/nativeads/AdbladeNative-v3.java), and rename the file to `AdbladeNative.java`.
 
 You can integrate all three types of ads, a combination of them, or a single ad type.
 

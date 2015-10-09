@@ -60,7 +60,7 @@ ViewBinder binder = new ViewBinder.Builder(R.layout.list_item_native_ad)
     .titleId(R.id.textViewTitle)
     .textId(R.id.textViewDescription)
     .addExtra(com.mopub.nativeads.AdbladeNative.EXTRA_DISPLAY_NAME, R.id.textViewDisplayName)
-    .daaIconImageId(R.id.native_ad_daa_icon_image)
+    .privacyInformationIconImageId(R.id.native_ad_daa_icon_image)
     .build();
 ```
 
